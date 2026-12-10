@@ -158,7 +158,7 @@ jobs:
           '@ | Out-File -Encoding ascii sdk/keyboard.h
 
           @'
-          #include "sdk/main.h"
+          #include "main.h"
           void ScriptMain();
           BOOL APIENTRY DllMain(HMODULE hInstance, DWORD reason, LPVOID lpReserved) {
               if (reason == DLL_PROCESS_ATTACH) {
